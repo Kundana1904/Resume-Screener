@@ -12,8 +12,14 @@ FROM eclipse-temurin:21-jre-alpine
 WORKDIR /app
 COPY --from=builder /app/target/*.jar app.jar
 
-# Dynamic Port Assignment for Render Deployment
+# Render injects PORT at runtime; default to 8080 for local Docker runs
 EXPOSE 8080
 ENV PORT=8080
 
-ENTRYPOINT ["java", "-jar", "app.jar"]
+# Activate the 'prod' profile so application-prod.yml is used on Render
+# (PostgreSQL, no H2 console). PORT env var from Render is picked up by
+# server.port: ${PORT:8080} in application.yml / application-prod.yml.
+ENTRYPOINT ["java", \
+            "-Dserver.port=${PORT}", \
+            "-Dspring.profiles.active=prod", \
+            "-jar", "app.jar"]

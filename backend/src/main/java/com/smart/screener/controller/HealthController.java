@@ -12,13 +12,28 @@ import java.time.Instant;
 import java.util.Map;
 
 @RestController
-@RequestMapping("/api")
 @CrossOrigin(origins = "*")
-@Tag(name = "Health", description = "Service health check endpoint")
+@Tag(name = "Health", description = "Service health check endpoints")
 public class HealthController {
 
-    @GetMapping("/health")
-    @Operation(summary = "Health check - returns service status")
+    /**
+     * Root endpoint - confirms backend is reachable on Render and other deployments.
+     * Avoids the "No static resource ." error when hitting the bare deployment URL.
+     */
+    @GetMapping("/")
+    @Operation(summary = "Root - confirms the AI Resume Analyzer backend is live")
+    public ResponseEntity<Map<String, Object>> root() {
+        return ResponseEntity.ok(Map.of(
+                "status", "UP",
+                "message", "AI Resume Analyzer backend is running",
+                "api", "/api/screener",
+                "health", "/api/health",
+                "docs", "/swagger-ui.html"
+        ));
+    }
+
+    @GetMapping("/api/health")
+    @Operation(summary = "Health check - returns service status and timestamp")
     public ResponseEntity<Map<String, Object>> health() {
         return ResponseEntity.ok(Map.of(
                 "status", "UP",
