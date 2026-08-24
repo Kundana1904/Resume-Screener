@@ -1,4 +1,4 @@
-# AI Resume Analyzer
+# AI Resume Screener
 
 > **An AI-powered recruitment assistant and semantic resume screening platform that parses resumes, evaluates candidate skills and experience against job descriptions, computes match scores, identifies skill gaps, and ranks candidates for recruiter shortlisting.**
 
