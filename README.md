@@ -6,7 +6,7 @@
 
 ## 📌 Project Overview
 
-**AI Resume Analyzer** is an intelligent candidate evaluation and resume screening application built to streamline modern technical hiring. Recruiter workloads often involve sifting through hundreds of resumes across multiple formats. AI Resume Analyzer automates candidate information extraction, compares candidate qualifications semantically against target job descriptions, computes composite match scores, highlights matched vs. missing skills, provides actionable recruiter reasoning, and automates candidate ranking with 1-click shortlist controls.
+**AI Resume Screener** is an intelligent candidate evaluation and resume screening application built to streamline modern technical hiring. Recruiter workloads often involve sifting through hundreds of resumes across multiple formats. AI Resume Screener automates candidate information extraction, compares candidate qualifications semantically against target job descriptions, computes composite match scores, highlights matched vs. missing skills, provides actionable recruiter reasoning, and automates candidate ranking with 1-click shortlist controls.
 
 ---
 
@@ -17,7 +17,7 @@ Traditional keyword-based Applicant Tracking Systems (ATS) suffer from critical 
 - **Lack of Holistic Context**: Pure keyword counts ignore candidate seniority, hands-on experience duration, and degree relevance.
 - **Manual Screening Fatigue**: Reviewing extensive multi-page resumes across PDF and text formats is time-consuming and error-prone.
 
-**AI Resume Analyzer** solves these challenges by combining document parsing (Apache PDFBox), generative AI semantic analysis (Google Gemini), a high-fidelity local semantic fallback engine, and an interactive recruiter dashboard.
+**AI Resume Screener** solves these challenges by combining document parsing (Apache PDFBox), generative AI semantic analysis (Google Gemini), a high-fidelity local semantic fallback engine, and an interactive recruiter dashboard.
 
 ---
 
