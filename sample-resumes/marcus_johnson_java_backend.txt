@@ -1,0 +1,28 @@
+Marcus Johnson
+Email: marcus.j@email.com | Phone: +1-555-0188 | Atlanta, GA
+GitHub: github.com/marcusj-backend | LinkedIn: linkedin.com/in/marcusjohnson-java
+
+PROFESSIONAL SUMMARY
+Backend Software Engineer with 7 years of specialized experience in Java, Spring Boot, Spring Security, Hibernate, MySQL, and event-driven architecture with Apache Kafka. Passionate about designing robust, highly secure, and resilient microservices.
+
+TECHNICAL SKILLS
+- Languages: Java (11, 17, 21), SQL, Bash, Python
+- Backend Frameworks: Spring Boot, Spring Data JPA, Spring Security, Hibernate, REST API, Microservices
+- Databases & Messaging: MySQL, PostgreSQL, Oracle, Redis, Apache Kafka, RabbitMQ
+- DevOps & Tools: Docker, Git, Maven, Gradle, Jenkins, Linux, JUnit, Mockito
+
+WORK EXPERIENCE
+Senior Backend Engineer | Enterprise Systems Inc, Atlanta, GA
+2019 – Present
+- Designed and maintained core transactional banking APIs using Spring Boot, JPA, and MySQL.
+- Implemented asynchronous event streaming with Apache Kafka processing 50,000 events/second.
+- Built comprehensive JUnit and Mockito test suites to ensure 92% unit test code coverage.
+
+Java Software Developer | CoreTech Solutions, Atlanta, GA
+2017 – 2019
+- Developed RESTful web services in Spring MVC and Hibernate for inventory management systems.
+- Handled MySQL database schema migrations, query tuning, and stored procedures.
+
+EDUCATION
+Master of Science in Software Engineering
+Georgia Institute of Technology, Atlanta, GA (2015 – 2017)

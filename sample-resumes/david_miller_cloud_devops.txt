@@ -1,0 +1,29 @@
+David Miller
+Email: david.miller@email.com | Phone: +1-555-0812 | Austin, TX
+LinkedIn: linkedin.com/in/davidmiller-cloud | GitHub: github.com/dmiller-ops
+
+PROFESSIONAL SUMMARY
+Cloud Infrastructure and DevOps Engineer with 5+ years of experience designing automated deployment pipelines, managing Kubernetes clusters, and deploying containerized Spring Boot and Node.js applications on AWS and GCP.
+
+TECHNICAL SKILLS
+- Cloud Platforms: AWS (EKS, ECS, S3, RDS, IAM, CloudFront), Google Cloud (GCP)
+- Containers & Orchestration: Docker, Kubernetes, Helm, Docker Compose
+- CI/CD & Automation: GitHub Actions, Jenkins, Terraform, Ansible, Bash
+- Backend & Databases: Python, Bash, Node.js, PostgreSQL, MySQL, Redis, REST API
+- Monitoring & Security: Prometheus, Grafana, ELK Stack, Datadog
+
+WORK EXPERIENCE
+Senior Cloud & DevOps Engineer | ScaleOps Technologies, Austin, TX
+2020 – Present
+- Built automated multi-environment CI/CD workflows using GitHub Actions and Terraform for 15+ backend microservices.
+- Managed Kubernetes clusters running 200+ microservice pods with 99.99% availability.
+- Collaborated with Java and React engineering teams to streamline container builds and Docker staging environments.
+
+Site Reliability Engineer | CloudWave Solutions, Dallas, TX
+2018 – 2020
+- Automated AWS infrastructure provisioning using Terraform and CloudFormation.
+- Configured real-time alerting and log aggregation using Prometheus, Grafana, and Elasticsearch.
+
+EDUCATION
+Bachelor of Science in Electrical and Computer Engineering
+University of Texas at Austin (2014 – 2018)

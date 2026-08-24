@@ -1,0 +1,28 @@
+Priya Sharma
+Email: priya.sharma@email.com | Phone: +1-555-0144 | San Jose, CA
+Portfolio: priyasharma.io | GitHub: github.com/priyasharma-ui
+
+PROFESSIONAL SUMMARY
+Frontend Software Engineer with 5+ years of experience crafting interactive, accessible, and high-performance user interfaces using React, JavaScript, TypeScript, and Tailwind CSS. Strong foundation in state management, REST API integration, web performance optimization, and modern design systems.
+
+TECHNICAL SKILLS
+- Languages: JavaScript (ES6+), TypeScript, HTML5, CSS3, SQL
+- Frontend: React, Next.js, Redux Toolkit, Context API, Tailwind CSS, Vite, Webpack, Axios
+- Backend / APIs: Node.js, Express, REST API, GraphQL integration
+- Cloud & Tools: Git, GitHub Actions, AWS S3, Postman, Jest, Cypress, Figma, Agile
+
+WORK EXPERIENCE
+Senior Frontend Developer | WebCraft Studios, San Jose, CA
+2020 – Present
+- Spearheaded the redesign of flagship SaaS customer portals using React 18, TypeScript, and Tailwind CSS.
+- Optimized web vitals and bundle load speed by 35% using dynamic code splitting and asset caching.
+- Collaborated closely with backend Java/Spring API teams to define strict REST schemas and data models.
+
+Frontend Engineer | StudioDesign Interactive, Sunnyvale, CA
+2018 – 2020
+- Built responsive user dashboards and interactive charting interfaces using React and Axios.
+- Wrote end-to-end integration tests using Jest and Cypress, achieving 88% test coverage.
+
+EDUCATION
+Bachelor of Technology in Information Technology
+IIT Delhi (2014 – 2018)

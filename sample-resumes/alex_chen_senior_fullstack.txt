@@ -1,0 +1,32 @@
+Alex Chen
+Email: alex.chen@email.com | Phone: +1-555-0192 | Seattle, WA
+LinkedIn: linkedin.com/in/alexchen-dev | GitHub: github.com/alexchen-cloud
+
+PROFESSIONAL SUMMARY
+Senior Full Stack Engineer with 6+ years of end-to-end software development experience specializing in Java, Spring Boot microservices, React, TypeScript, and AWS cloud infrastructures. Proven track record of architecting scalable enterprise REST APIs, optimizing relational SQL performance, and deploying containerized applications with Docker and Kubernetes.
+
+TECHNICAL SKILLS
+- Languages: Java, TypeScript, JavaScript, SQL, Python, HTML5, CSS3
+- Frontend: React, Redux, Next.js, Tailwind CSS, Vite, Axios, Responsive Design
+- Backend & Frameworks: Spring Boot, Spring Data JPA, Hibernate, Node.js, Express, REST API, Microservices
+- Cloud & DevOps: AWS (ECS, S3, RDS, Lambda), Docker, Kubernetes, CI/CD, GitHub Actions, Linux
+- Databases & Messaging: PostgreSQL, MySQL, Redis, Kafka
+- Testing & Tools: JUnit, Mockito, Jest, Git, Maven, Postman, Jira, Agile/Scrum
+
+PROFESSIONAL EXPERIENCE
+Lead Full Stack Engineer | FinTech Innovations Corp, Seattle, WA
+2021 – Present
+- Architected and delivered 8+ high-availability Spring Boot microservices handling 2.5M daily transactions.
+- Developed modular React & TypeScript web client dashboards with real-time financial tracking widgets.
+- Containerized backend microservices using Docker and orchestrated zero-downtime AWS deployments.
+- Implemented PostgreSQL database indexing and query optimization, reducing latency by 42%.
+
+Senior Backend Software Engineer | CloudSoft Systems, Bellevue, WA
+2018 – 2021
+- Designed and maintained RESTful API services using Spring Boot, Hibernate, and MySQL.
+- Built reusable frontend components in React for internal administration and telemetry dashboards.
+- Integrated automated CI/CD deployment pipelines using GitHub Actions and Docker.
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of Washington, Seattle, WA (2014 – 2018)

@@ -1,0 +1,26 @@
+Emily Davis
+Email: emily.davis@email.com | Phone: +1-555-0123 | Boston, MA
+GitHub: github.com/emilydavis-code
+
+PROFESSIONAL SUMMARY
+Motivated Junior Software Developer with a background in Python, Flask, JavaScript, and HTML/CSS. Eager to contribute foundational programming skills, rapid learning capability, and passion for web development in an entry-level software team.
+
+TECHNICAL SKILLS
+- Languages: Python, JavaScript, HTML5, CSS3, Basic SQL
+- Frameworks: Flask, Bootstrap, Basic React
+- Tools: Git, GitHub, VS Code, Postman, SQLite
+
+EXPERIENCE & INTERNSHIPS
+Junior Web Developer Intern | CodeHub Labs, Boston, MA
+2023 – 2024
+- Assisted in building lightweight internal prototypes using Python Flask and SQLite.
+- Created responsive HTML/CSS landing pages and verified cross-browser compatibility.
+- Participated in weekly agile standup meetings and git version control workflows.
+
+Academic Capstone Project | Boston University
+2023
+- Built a web-based data dashboard using Python and Chart.js to visualize public transportation data.
+
+EDUCATION
+Bachelor of Science in Mathematics
+Boston University, Boston, MA (2019 – 2023)
